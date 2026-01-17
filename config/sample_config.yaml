@@ -1,0 +1,25 @@
+data:
+  data_dir: data
+  max_samples: 1000
+  seed: 42
+  test_ratio: 0.15
+  train_ratio: 0.7
+  val_ratio: 0.15
+logging:
+  console: true
+  file: null
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: INFO
+model:
+  batch_size: 1
+  device: auto
+  do_sample: true
+  max_length: 150
+  model_name: t5-small
+  num_return_sequences: 2
+  temperature: 0.8
+web:
+  debug: false
+  host: localhost
+  port: 8501
+  theme: light
